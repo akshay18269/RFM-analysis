@@ -1,6 +1,6 @@
 RFM Analysis
 
-This project performs RFM (Recency, Frequency, Monetary) analysis to segment customers based on their purchasing behavior. The goal is to identify valuable customer groups and provide insights for targeted marketing strategies.
+I performed RFM (Recency, Frequency, Monetary) analysis to segment customers based on their purchasing behavior. The goal is to identify valuable customer groups and provide insights for targeted marketing strategies.
 
 Project Overview
 
